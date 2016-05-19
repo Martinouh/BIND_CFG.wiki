@@ -86,7 +86,7 @@ Arrêter le container :
 
 Fonctione avec le --name du container
 
-Supprimer le container arrêter : 
+Supprimer le container arrêté : 
 
 > docker rm bind
 
